@@ -4,7 +4,6 @@
 
 Logic Green is a very very very cheap MCUs.
 
-
 # Databooks
 [LGT8FX8P](https://www.avrfreaks.net/sites/default/files/forum_attachments/LGT8F88P%20LGT8F168P%20LGT8F328P%20translated.pdf)
 
@@ -12,8 +11,14 @@ Logic Green is a very very very cheap MCUs.
 
 # Usage
 
-- Install platformIO
-- Install this platform into `%USER%\.platformio\platforms\`
+The newest dbuezas/lgt8fx support platformIO now so use dbuezas/lgt8fx directly.
+
+```
+platform = https://github.com/dbuezas/lgt8fx/releases/download/v3.0.0/lgt8f-3.0.0.zip
+board = LGT8F328P
+framework = arduino
+```
+
 
 # Change cpu clock
 
