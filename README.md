@@ -11,7 +11,7 @@ Logic Green is a very very very cheap MCUs.
 
 # Usage
 
-The newest dbuezas/lgt8fx support platformIO now so use dbuezas/lgt8fx directly.
+The newest [dbuezas/lgt8fx](https://github.com/dbuezas/lgt8fx) support platformIO now so use dbuezas/lgt8fx directly.
 
 ```
 platform = https://github.com/dbuezas/lgt8fx/releases/download/v3.0.0/lgt8f-3.0.0.zip
